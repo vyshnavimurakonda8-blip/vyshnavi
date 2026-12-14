@@ -1,4 +1,0 @@
-from chaos import router as chaos_router
-app.include_router(chaos_router)
-pip install fastapi uvicorn
-uvicorn main:app --port 8000
