@@ -1,0 +1,2 @@
+from chaos import router as chaos_router
+app.include_router(chaos_router)
