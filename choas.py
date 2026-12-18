@@ -37,5 +37,4 @@ def threads(n: int = 4, seconds: int = 2):
     for t in ts:
         t.join()
     return {"threads": n, "seconds": seconds}
-
-
+    
