@@ -13,10 +13,12 @@ _leaked = []
 def leak(mb: int = 1):
     _leaked.append("x" * (mb * 1024 * 1024))
     return {"leaked_chunks": len(_leaked), "approx_total_mb": len(_leaked) * mb} 
-    def _burn(seconds):
+        def _burn(seconds):
     end = time.time() + seconds
+
     while time.time() < end:
         sum(i * i for i in range(10000))
+    end = time.time() + seconds
 
 
 @router.get("/cpu")
