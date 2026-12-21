@@ -21,3 +21,15 @@ In a second terminal:
 ```bash
 locust -f locustfile.py --headless -u 5 -r 1 -t 5m
 ```
+
+## Benchmark (overhead audit)
+
+Checks that the profiler adds under 2% throughput degradation.
+
+```bash
+python benchmark.py
+```
+
+It starts the target app fresh for each run, alternates baseline and profiled runs (3 rounds each), and saves Locust CSVs in `results/`. The summary table and PASS/FAIL verdict are in `benchmark.md`.
+
+Settings (users, spawn rate, duration, rounds) are at the top of `benchmark.py`.
