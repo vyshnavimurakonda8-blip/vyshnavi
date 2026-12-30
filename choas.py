@@ -37,3 +37,6 @@ def threads(n: int = 4, seconds: int = 2):
         t.join()
     return {"threads": n, "seconds": seconds}
     
+    @router.get("/checkout")
+    def checkout():
+    return {"total": checkout_total()}
