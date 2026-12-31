@@ -39,4 +39,13 @@ def threads(n: int = 4, seconds: int = 2):
     
     @router.get("/checkout")
     def checkout():
+    return {"total": checkout_total()}
+
+
+def checkout_total():
+    rounds = 60_000
+    total = 0
+    for i in range(rounds):
+        total = (total + i * i) % 1_000_003
+    return total
 
