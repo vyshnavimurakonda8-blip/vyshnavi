@@ -39,4 +39,4 @@ def threads(n: int = 4, seconds: int = 2):
     
     @router.get("/checkout")
     def checkout():
-    return {"total": checkout_total()}
+
